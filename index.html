@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shinchan - Adventure Game</title>
+</head>
+<body>
+
+<!-- Top header line (slightly different) -->
+<center>Welcome to Shinchan: Adventure Game - Meet the Characters!</center>
+
+<main>
+    <!-- Banner Image -->
+    <center>
+        <img src="assets/shin-chan-banner.jpg" alt="Shinchan Banner" width="100%">
+    </center>
+    <br>
+
+    <!-- Game Title (slightly different) -->
+    <h1>Shinchan: Adventure Game</h1>
+    <p>(Now available on: Nintendo Switch, Windows PC, and Steam)</p>
+
+    <!-- Video Section -->
+    <center>
+        <video width="800" controls>
+            <source src="assets/shinchan-and-the-coal-town.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </center>
+    <br>
+
+    <!-- Characters Section Title -->
+    <h2>Meet the Nohara Family & Friends</h2>
+
+    <!-- Table layout: 3 columns, 2 rows -->
+    <table width="100%" border="0">
+        <!-- Row 1: Shinchan / Misae / Hiroshi -->
+        <tr align="center" valign="top">
+            <td width="33%">
+                <h3>Shinnosuke Nohara (Shinchan)</h3>
+                <img src="assets/character-shinchan.png" alt="Shinchan" width="120"><br>
+                <p>Loves action masks, dancing, and causing trouble. Always makes everyone laugh.</p>
+            </td>
+            <td width="33%">
+                <h3>Misae Nohara (Mom)</h3>
+                <img src="assets/character-misae.webp" alt="Misae Nohara" width="120"><br>
+                <p>Runs the household with a firm hand. Known for her angry fist bumps.</p>
+            </td>
+            <td width="33%">
+                <h3>Hiroshi Nohara (Dad)</h3>
+                <img src="assets/character-hiroshi.webp" alt="Hiroshi Nohara" width="120"><br>
+                <p>Works at a company. Loves beer and sleeping. A kind father at heart.</p>
+            </td>
+        </tr>
+        <!-- Row 2: Himawari / Shiro / Kazama -->
+        <tr align="center" valign="top">
+            <td width="33%">
+                <h3>Himawari (Sister)</h3>
+                <img src="assets/character-himawari.png" alt="Himawari" width="120"><br>
+                <p>Loves shiny things and shopping. Stronger than she looks!</p>
+            </td>
+            <td width="33%">
+                <h3>Yukino Nohara (Shiro)</h3>
+                <img src="assets/character-shiro.png" alt="Shiro" width="120"><br>
+                <p>The cutest and smartest dog. Always follows Shinchan around.</p>
+            </td>
+            <td width="33%">
+                <h3>Toru Kazama</h3>
+                <img src="assets/character-toru-kazama.webp" alt="Toru Kazama" width="120"><br>
+                <p>Shinchan's best friend. Smart, responsible, and a bit unlucky.</p>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Shinchan GIF -->
+    <center>
+        <img src="assets/shinchan.gif" alt="Shinchan GIF" width="250">
+    </center>
+    <br>
+
+    <!-- Poster Image -->
+    <center>
+        <img src="assets/shinchan-coal-town-poster.jpg" alt="Shinchan Adventure Poster" width="400">
+    </center>
+    <br>
+
+    <!-- Naughtiest Son Image -->
+    <center>
+        <img src="assets/naughtiest-son.jpg" alt="Naughtiest Son" width="300">
+    </center>
+    <br>
+
+    <!-- Who's your favorite section (slightly different form) -->
+    <h2>Who is your favorite character?</h2>
+
+    <form>
+        <label for="favorite">Choose your favorite character:</label>
+        <select id="favorite" name="favorite">
+            <option>Shinchan</option>
+            <option>Misae</option>
+            <option>Hiroshi</option>
+            <option>Himawari</option>
+            <option>Shiro</option>
+            <option>Kazama</option>
+        </select>
+        <br><br>
+
+        <label>Don't see your favorite? Tell us below:</label><br>
+        <label for="otherCharacter">Other character name:</label>
+        <input type="text" id="otherCharacter" name="otherCharacter" placeholder="Type character name here">
+        <br><br>
+
+        <label for="reason">Why do you like this character?</label><br>
+        <textarea id="reason" name="reason" rows="3" cols="40" placeholder="Tell us your reason..."></textarea>
+        <br><br>
+
+        <h3>Tell us about yourself</h3>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your full name">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <label for="dob">Birth Date:</label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="Your email address">
+        <br><br>
+
+        <input type="submit" value="Send">
+        <input type="reset" value="Clear">
+    </form>
+</main>
+
+<!-- Footer (slightly different) -->
+<footer>
+    <center>© 2025 Programming4 - Shinchan Fan Page</center>
+    <center>Contact us: shinchan-adventure@fanmail.com</center>
+</footer>
+
+</body>
+</html>
